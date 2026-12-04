@@ -1,3 +1,5 @@
+<p align="center"><sub><b>English</b> · <a href="README.es.md">Español</a></sub></p>
+
 <p align="center">
   <img src="icon.png" width="128" height="128" alt="wippey app icon">
 </p>
